@@ -1,0 +1,11 @@
+
+CREATE DATABASE IF NOT EXISTS tripdb;
+USE tripdb;
+CREATE TABLE IF NOT EXISTS trips (
+  id INT AUTO_INCREMENT PRIMARY KEY,
+  destination VARCHAR(255) NOT NULL,
+  start_date DATE NOT NULL,
+  end_date DATE NOT NULL,
+  price DOUBLE,
+  status VARCHAR(50)
+);

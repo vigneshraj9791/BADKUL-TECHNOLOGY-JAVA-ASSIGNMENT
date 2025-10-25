@@ -1,0 +1,73 @@
+{
+  "info": {
+    "name": "Trip API",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Create Trip",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"destination\": \"Paris\", \"startDate\": \"2025-09-10\", \"endDate\": \"2025-09-20\", \"price\": 1500.0, \"status\": \"PLANNED\"}"
+        },
+        "url": {
+          "raw": "http://localhost:8080/api/trips",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "api",
+            "trips"
+          ]
+        }
+      }
+    },
+    {
+      "name": "Get Trips",
+      "request": {
+        "method": "GET",
+        "url": {
+          "raw": "http://localhost:8080/api/trips",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "api",
+            "trips"
+          ]
+        }
+      }
+    },
+    {
+      "name": "Summary",
+      "request": {
+        "method": "GET",
+        "url": {
+          "raw": "http://localhost:8080/api/trips/summary",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "api",
+            "trips",
+            "summary"
+          ]
+        }
+      }
+    }
+  ]
+}
